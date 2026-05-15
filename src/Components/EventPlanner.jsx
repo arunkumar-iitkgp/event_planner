@@ -1,6 +1,6 @@
 import React from 'react';
 import './EventPlanner.css'; // Import CSS file for styling
-
+import Footer from './Footer'; // include Footer component as attribute as below
 const EventPlanner = () => {
     return (
         <div className="event-planner-container">
